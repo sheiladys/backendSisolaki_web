@@ -24,4 +24,4 @@ web.use(privateRouter);
 
 //error middleware
 web.use(errorMiddleware);
-web.listen(process.env.SERVER_PORT);
+const PORT = process.env.PORT || process.env.SERVER_PORT || 3000; web.listen(PORT, () => { console.log(Server running on port ${PORT}); });
